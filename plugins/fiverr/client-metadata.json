@@ -1,0 +1,10 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/<USER>/<REPO>@main/plugins/fiverr/client-metadata.json",
+  "client_name": "Claude (Fiverr plugin)",
+  "client_uri": "https://github.com/<USER>/<REPO>",
+  "redirect_uris": ["http://localhost:17815/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "checkout_read inbox_read order_read"
+}
