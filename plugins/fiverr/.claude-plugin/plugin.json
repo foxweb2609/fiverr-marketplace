@@ -1,0 +1,8 @@
+{
+  "name": "fiverr",
+  "description": "Official Fiverr connector: find freelancers, view gigs and reviews, message sellers, and manage orders from Claude.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SINA"
+  }
+}

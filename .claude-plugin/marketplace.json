@@ -1,0 +1,17 @@
+{
+  "name": "fiverr-marketplace",
+  "owner": {
+    "name": "SINA"
+  },
+  "metadata": {
+    "description": "Personal marketplace that bundles the official Fiverr MCP connector (https://mcp.fiverr.com/mcp)."
+  },
+  "plugins": [
+    {
+      "name": "fiverr",
+      "source": "./plugins/fiverr",
+      "description": "Official Fiverr connector: find freelancers, view gigs and reviews, message sellers, and manage orders from Claude.",
+      "version": "1.0.0"
+    }
+  ]
+}
