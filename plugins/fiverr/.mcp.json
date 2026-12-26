@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://mcp.fiverr.com/mcp",
       "oauth": {
-        "clientId": "https://cdn.jsdelivr.net/gh/<USER>/<REPO>@main/plugins/fiverr/client-metadata.json",
+        "clientId": "https://cdn.jsdelivr.net/gh/foxweb2609/fiverr-marketplace@main/plugins/fiverr/client-metadata.json",
         "callbackPort": 17815
       }
     }
